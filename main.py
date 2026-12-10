@@ -15,7 +15,7 @@ import os
 
 LETTER = (
     "Dear Marcus,\n"
-    "I heard about the 10x long that liquidated at 4 a.m. — the $800 "
+    "I heard about the 10x long that liquidated at 4 a.m. \u2014 the $800 "
     "you'd saved for your motorbike service, gone in one red candle, and "
     "the worst part is you told your mum the market \"corrected\" because "
     "you couldn't tell her the truth.\n"
@@ -26,7 +26,7 @@ LETTER = (
     "tool. Put the leverage down, keep the $50-a-month habit, and let the "
     "next year surprise you instead.\n"
     "I'm proud you told me. Keep telling me.\n"
-    "— Me"
+    "\u2014 Me"
 )
 
 
